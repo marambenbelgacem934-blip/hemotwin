@@ -1,0 +1,5 @@
+notes
+slope : when i changed it from 6 to 9 it made the dip much deeper and it crossed 0,5 threshold so the slope controls the level of sensititvity the patient has toward the drug
+MTT: when changing it to 130 it pushed the nadir to later time from 9.5 to 12.4 so MTT controls when the nadir arrives 
+when putting the dose=0 the curve didn't happen and the line stayed consistent at 5 which prove that the model doesn't work unless there is chemotherapy
+* the slope and MTT are unique for each patient and the twin estimates them from blood count 
