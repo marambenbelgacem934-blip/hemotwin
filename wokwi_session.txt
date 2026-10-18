@@ -1,0 +1,21 @@
+{"status":"HemoTwin Node Initialized","core":"ESP32-C3"}
+{"patient_id":"P001","seq":0,"skin_temp_c":36.50,"baseline_c":36.40,"delta_c":0.00,"fever_flag":false,"signal_quality":"poor","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":1,"skin_temp_c":36.50,"baseline_c":36.40,"delta_c":0.00,"fever_flag":false,"signal_quality":"poor","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":2,"skin_temp_c":35.99,"baseline_c":36.36,"delta_c":-0.41,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":3,"skin_temp_c":36.05,"baseline_c":36.33,"delta_c":-0.31,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":4,"skin_temp_c":36.09,"baseline_c":36.30,"delta_c":-0.24,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":5,"skin_temp_c":36.18,"baseline_c":36.29,"delta_c":-0.12,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":6,"skin_temp_c":36.25,"baseline_c":36.29,"delta_c":-0.05,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":7,"skin_temp_c":36.35,"baseline_c":36.29,"delta_c":0.06,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":8,"skin_temp_c":36.78,"baseline_c":36.29,"delta_c":0.49,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":9,"skin_temp_c":37.18,"baseline_c":36.29,"delta_c":0.88,"fever_flag":false,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":10,"skin_temp_c":37.45,"baseline_c":36.29,"delta_c":1.16,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":11,"skin_temp_c":37.74,"baseline_c":36.29,"delta_c":1.45,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":12,"skin_temp_c":37.94,"baseline_c":36.40,"delta_c":1.54,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":13,"skin_temp_c":38.17,"baseline_c":36.40,"delta_c":1.77,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":14,"skin_temp_c":38.36,"baseline_c":36.40,"delta_c":1.96,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":15,"skin_temp_c":38.49,"baseline_c":36.40,"delta_c":2.09,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":16,"skin_temp_c":38.59,"baseline_c":36.40,"delta_c":2.19,"fever_flag":true,"signal_quality":"good","marker":false,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":17,"skin_temp_c":38.65,"baseline_c":36.40,"delta_c":2.25,"fever_flag":true,"signal_quality":"good","marker":true,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":18,"skin_temp_c":38.70,"baseline_c":36.40,"delta_c":2.30,"fever_flag":true,"signal_quality":"good","marker":true,"battery_pct":94,"fw_version":"0.4.1"}
+{"patient_id":"P001","seq":19,"skin_temp_c":38.73,"baseline_c":36.40,"delta_c":2.33,"fever_flag":true,"signal_quality":"good","marker":true,"battery_pct":94,"fw_version":"0.4.1"}
